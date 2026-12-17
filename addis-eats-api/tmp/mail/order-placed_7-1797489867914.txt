@@ -1,0 +1,10 @@
+Your order #7 at Habesha Kitchen is confirmed.
+
+Items:
+- Doro Wat: 450.00 ETB
+
+Total: 450.00 ETB
+
+View your order: http://localhost:5500/orders/7
+
+Addis Eats

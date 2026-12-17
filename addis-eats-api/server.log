@@ -1,0 +1,488 @@
+{"level":30,"time":1797492975841,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"NestFactory","msg":"Starting Nest application..."}
+{"level":40,"time":1797492975843,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"AiModule","msg":"AI provider: fake (AI_API_KEY not set)"}
+{"level":30,"time":1797492975843,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"QueueModule dependencies initialized"}
+{"level":30,"time":1797492975843,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"BullModule dependencies initialized"}
+{"level":30,"time":1797492975843,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"MonitoringModule dependencies initialized"}
+{"level":30,"time":1797492975843,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"PassportModule dependencies initialized"}
+{"level":30,"time":1797492975844,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"CatalogModule dependencies initialized"}
+{"level":30,"time":1797492975844,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"ConfigHostModule dependencies initialized"}
+{"level":30,"time":1797492975844,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"ThrottlerModule dependencies initialized"}
+{"level":30,"time":1797492975845,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"AiModule dependencies initialized"}
+{"level":30,"time":1797492975845,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"DiscoveryModule dependencies initialized"}
+{"level":30,"time":1797492975845,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"ConfigModule dependencies initialized"}
+{"level":30,"time":1797492975845,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"TriageModule dependencies initialized"}
+{"level":30,"time":1797492975845,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"EventEmitterModule dependencies initialized"}
+{"level":30,"time":1797492975845,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"ScheduleModule dependencies initialized"}
+{"level":30,"time":1797492975845,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"LoggerModule dependencies initialized"}
+{"level":30,"time":1797492975845,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"BullModule dependencies initialized"}
+{"level":30,"time":1797492975845,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"BullModule dependencies initialized"}
+{"level":30,"time":1797492975846,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"BullModule dependencies initialized"}
+{"level":30,"time":1797492975846,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"BullModule dependencies initialized"}
+{"level":30,"time":1797492975848,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"JwtModule dependencies initialized"}
+{"level":30,"time":1797492975848,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"DishesModule dependencies initialized"}
+{"level":30,"time":1797492975848,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"ImagesModule dependencies initialized"}
+{"level":30,"time":1797492975848,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"RestaurantsModule dependencies initialized"}
+{"level":30,"time":1797492975848,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"NotificationsModule dependencies initialized"}
+{"level":30,"time":1797492975849,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"AuthModule dependencies initialized"}
+{"level":30,"time":1797492975849,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"GatewayModule dependencies initialized"}
+{"level":30,"time":1797492975849,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"AppModule dependencies initialized"}
+{"level":30,"time":1797492975849,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"ProbeModule dependencies initialized"}
+{"level":30,"time":1797492975849,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"OrdersModule dependencies initialized"}
+{"level":30,"time":1797492975849,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"MaintenanceModule dependencies initialized"}
+{"level":30,"time":1797492975849,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"InstanceLoader","msg":"SupportModule dependencies initialized"}
+{"level":30,"time":1797492975849,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"WebSocketsController","msg":"OrdersGateway subscribed to the \"watchOrder\" message"}
+{"level":40,"time":1797492975849,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"LegacyRouteConverter","msg":"Unsupported route path: \"/api/*\". In previous versions, the symbols ?, *, and + were used to denote optional or repeating path parameters. The latest version of \"path-to-regexp\" now requires the use of named parameters. For example, instead of using a route like /users/* to capture all routes starting with \"/users\", you should use /users/*path. For more details, refer to the migration guide. Attempting to auto-convert to \"/api/{*path}\"..."}
+{"level":40,"time":1797492975849,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"LegacyRouteConverter","msg":"Unsupported route path: \"/api/*\". In previous versions, the symbols ?, *, and + were used to denote optional or repeating path parameters. The latest version of \"path-to-regexp\" now requires the use of named parameters. For example, instead of using a route like /users/* to capture all routes starting with \"/users\", you should use /users/*path. For more details, refer to the migration guide. Attempting to auto-convert to \"/api/{*path}\"..."}
+{"level":40,"time":1797492975850,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"LegacyRouteConverter","msg":"Unsupported route path: \"/api/*\". In previous versions, the symbols ?, *, and + were used to denote optional or repeating path parameters. The latest version of \"path-to-regexp\" now requires the use of named parameters. For example, instead of using a route like /users/* to capture all routes starting with \"/users\", you should use /users/*path. For more details, refer to the migration guide. Attempting to auto-convert to \"/api/{*path}\"..."}
+{"level":30,"time":1797492975850,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RoutesResolver","msg":"AuthController {/api/auth}:"}
+{"level":30,"time":1797492975850,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/auth/register, POST} route"}
+{"level":30,"time":1797492975850,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/auth/login, POST} route"}
+{"level":30,"time":1797492975850,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/auth/refresh, POST} route"}
+{"level":30,"time":1797492975850,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/auth/me, GET} route"}
+{"level":30,"time":1797492975850,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/auth/logout, POST} route"}
+{"level":30,"time":1797492975851,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RoutesResolver","msg":"DevMailController {/api/dev/mails}:"}
+{"level":30,"time":1797492975851,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/dev/mails, GET} route"}
+{"level":30,"time":1797492975859,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RoutesResolver","msg":"OrdersController {/api/orders}:"}
+{"level":30,"time":1797492975859,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/orders, POST} route"}
+{"level":30,"time":1797492975859,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/orders, GET} route"}
+{"level":30,"time":1797492975859,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/orders/:id, GET} route"}
+{"level":30,"time":1797492975859,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/orders/:id/cancel, POST} route"}
+{"level":30,"time":1797492975859,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/orders/:id/status, PATCH} route"}
+{"level":30,"time":1797492975859,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RoutesResolver","msg":"ImagesController {/api}:"}
+{"level":30,"time":1797492975859,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/restaurants/:id/image, POST} route"}
+{"level":30,"time":1797492975859,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/dishes/:id/image, POST} route"}
+{"level":30,"time":1797492975860,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RoutesResolver","msg":"RestaurantsController {/api/restaurants}:"}
+{"level":30,"time":1797492975860,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/restaurants, GET} route"}
+{"level":30,"time":1797492975860,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/restaurants/:id/dishes, GET} route"}
+{"level":30,"time":1797492975860,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/restaurants/:id, GET} route"}
+{"level":30,"time":1797492975860,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RoutesResolver","msg":"DishesController {/api/dishes}:"}
+{"level":30,"time":1797492975860,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/dishes, GET} route"}
+{"level":30,"time":1797492975860,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/dishes/:id, GET} route"}
+{"level":30,"time":1797492975860,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/dishes, POST} route"}
+{"level":30,"time":1797492975860,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/dishes/:id, PATCH} route"}
+{"level":30,"time":1797492975860,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RoutesResolver","msg":"SupportController {/api/support-messages}:"}
+{"level":30,"time":1797492975860,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/support-messages, POST} route"}
+{"level":30,"time":1797492975860,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/support-messages/:id, GET} route"}
+{"level":30,"time":1797492975860,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RoutesResolver","msg":"MaintenanceController {/api/maintenance}:"}
+{"level":30,"time":1797492975860,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/maintenance/sweep, POST} route"}
+{"level":30,"time":1797492975860,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RoutesResolver","msg":"ProbeController {/api/probe}:"}
+{"level":30,"time":1797492975860,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/probe/slow, GET} route"}
+{"level":30,"time":1797492975860,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/probe/staff, GET} route"}
+{"level":30,"time":1797492975860,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/probe/area, GET} route"}
+{"level":30,"time":1797492975860,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/probe/health, GET} route"}
+{"level":30,"time":1797492975860,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/probe/open, GET} route"}
+{"level":30,"time":1797492975860,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/probe/echo, POST} route"}
+{"level":30,"time":1797492975861,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RoutesResolver","msg":"BlockController {/api/probe}:"}
+{"level":30,"time":1797492975861,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/probe/block, GET} route"}
+{"level":30,"time":1797492975861,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"RouterExplorer","msg":"Mapped {/api/probe/offload, GET} route"}
+{"level":30,"time":1797492975861,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"NestApplication","msg":"Nest application successfully started"}
+{"level":30,"time":1797492976509,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/login"},"reqId":"5e1a40d9-42b8-4bb2-9006-a082ed25fea8","context":"HTTP","msg":"request","method":"POST","url":"/api/auth/login"}
+{"level":30,"time":1797492976809,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/login"},"reqId":"5e1a40d9-42b8-4bb2-9006-a082ed25fea8","context":"HTTP","msg":"response","method":"POST","url":"/api/auth/login","statusCode":200,"durationMs":300}
+{"level":30,"time":1797492977314,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/login"},"reqId":"8629555f-0eb9-4314-b127-720b0d8f7ffa","context":"HTTP","msg":"request","method":"POST","url":"/api/auth/login"}
+{"level":30,"time":1797492977676,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/login"},"reqId":"8629555f-0eb9-4314-b127-720b0d8f7ffa","context":"HTTP","msg":"response","method":"POST","url":"/api/auth/login","statusCode":200,"durationMs":362}
+{"level":30,"time":1797492978123,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/login"},"reqId":"cf0ac46c-62cd-4e31-9cf6-956b83cad6e7","context":"HTTP","msg":"request","method":"POST","url":"/api/auth/login"}
+{"level":30,"time":1797492978502,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/login"},"reqId":"cf0ac46c-62cd-4e31-9cf6-956b83cad6e7","context":"HTTP","msg":"response","method":"POST","url":"/api/auth/login","statusCode":200,"durationMs":379}
+{"level":30,"time":1797492978941,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/login"},"reqId":"3d626e48-d038-469c-9ed9-6e48fa73f568","context":"HTTP","msg":"request","method":"POST","url":"/api/auth/login"}
+{"level":30,"time":1797492979346,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/login"},"reqId":"3d626e48-d038-469c-9ed9-6e48fa73f568","context":"HTTP","msg":"response","method":"POST","url":"/api/auth/login","statusCode":200,"durationMs":405}
+{"level":30,"time":1797492979762,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/login"},"reqId":"3ac8f0c4-c5ae-495b-918e-4064e8f70dc8","context":"HTTP","msg":"request","method":"POST","url":"/api/auth/login"}
+{"level":30,"time":1797492980169,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/login"},"reqId":"3ac8f0c4-c5ae-495b-918e-4064e8f70dc8","context":"HTTP","msg":"response","method":"POST","url":"/api/auth/login","statusCode":200,"durationMs":407}
+{"level":30,"time":1797492980702,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/restaurants"},"reqId":"606a5811-b32c-429b-b82f-13b687b7d384","context":"HTTP","msg":"request","method":"GET","url":"/api/restaurants"}
+{"level":30,"time":1797492980705,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/restaurants"},"reqId":"606a5811-b32c-429b-b82f-13b687b7d384","context":"HTTP","msg":"response","method":"GET","url":"/api/restaurants","statusCode":200,"durationMs":3}
+{"level":30,"time":1797492981227,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/dishes"},"reqId":"aa24c662-33d2-4a8c-b7ee-dc2937727680","context":"HTTP","msg":"request","method":"GET","url":"/api/dishes"}
+{"level":30,"time":1797492981234,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/dishes"},"reqId":"aa24c662-33d2-4a8c-b7ee-dc2937727680","context":"HTTP","msg":"response","method":"GET","url":"/api/dishes","statusCode":200,"durationMs":7}
+{"level":30,"time":1797492981803,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/dishes"},"reqId":"11f8b8f0-dd2b-4d77-85c0-6f15635703e5","context":"HTTP","msg":"request","method":"GET","url":"/api/dishes"}
+{"level":30,"time":1797492981806,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/dishes"},"reqId":"11f8b8f0-dd2b-4d77-85c0-6f15635703e5","context":"HTTP","msg":"response","method":"GET","url":"/api/dishes","statusCode":200,"durationMs":3}
+{"level":30,"time":1797492982344,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/orders"},"reqId":"90833695-20c9-431f-ad4a-051d384ecc3d","context":"HTTP","msg":"request","method":"POST","url":"/api/orders","userId":"u-1"}
+{"level":30,"time":1797492982348,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/orders"},"reqId":"90833695-20c9-431f-ad4a-051d384ecc3d","context":"OrdersService","msg":"order created","orderId":7,"totalSantim":45000,"customerId":"u-1","restaurantId":1}
+{"level":30,"time":1797492982355,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/orders"},"reqId":"90833695-20c9-431f-ad4a-051d384ecc3d","context":"HTTP","msg":"response","method":"POST","url":"/api/orders","statusCode":201,"durationMs":12,"userId":"u-1"}
+{"level":30,"time":1797492982364,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/orders"},"reqId":"90833695-20c9-431f-ad4a-051d384ecc3d","context":"NotificationsService","msg":"job queued","job":"order-placed","jobId":"order-placed-7","orderId":7}
+{"level":30,"time":1797492982370,"pid":14332,"hostname":"DESKTOP-61CK8LP","reqId":"90833695-20c9-431f-ad4a-051d384ecc3d","context":"NotificationsProcessor","msg":"job started","job":"order-placed","jobId":"order-placed-7","orderId":7}
+{"level":30,"time":1797492982401,"pid":14332,"hostname":"DESKTOP-61CK8LP","reqId":"90833695-20c9-431f-ad4a-051d384ecc3d","context":"NotificationsProcessor","msg":"order-placed sent","orderId":7,"customerId":"u-1"}
+{"level":30,"time":1797492982402,"pid":14332,"hostname":"DESKTOP-61CK8LP","reqId":"90833695-20c9-431f-ad4a-051d384ecc3d","context":"NotificationsProcessor","msg":"job completed","job":"order-placed","jobId":"order-placed-7","orderId":7,"ms":32,"attempts":1}
+{"level":30,"time":1797492982427,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"NotificationsProcessor","reqId":"90833695-20c9-431f-ad4a-051d384ecc3d","queue":"notifications","job":"order-placed","jobId":"order-placed-7","outcome":"completed","attempts":1,"msg":"job completed"}
+{"level":30,"time":1797492982814,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/auth/me"},"reqId":"8c943703-8a39-4678-883d-396d39b4adba","context":"HTTP","msg":"request","method":"GET","url":"/api/auth/me","userId":"u-1"}
+{"level":30,"time":1797492982816,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/auth/me"},"reqId":"8c943703-8a39-4678-883d-396d39b4adba","context":"HTTP","msg":"response","method":"GET","url":"/api/auth/me","statusCode":200,"durationMs":2,"userId":"u-1"}
+{"level":40,"time":1797492983271,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/auth/me"},"reqId":"ececed55-b504-4d2d-a7b7-3ed57158c6bc","context":"ExceptionFilter","statusCode":401,"path":"/api/auth/me","msg":"request rejected"}
+{"level":30,"time":1797492983778,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/register"},"reqId":"b9e8dd7c-9407-4075-a0b2-d0667eee5ca2","context":"HTTP","msg":"request","method":"POST","url":"/api/auth/register"}
+{"level":30,"time":1797492983782,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/register"},"reqId":"b9e8dd7c-9407-4075-a0b2-d0667eee5ca2","context":"HTTP","msg":"response","method":"POST","url":"/api/auth/register","statusCode":201,"durationMs":4}
+{"level":40,"time":1797492983782,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/register"},"reqId":"b9e8dd7c-9407-4075-a0b2-d0667eee5ca2","context":"ExceptionFilter","statusCode":409,"path":"/api/auth/register","msg":"request rejected"}
+{"level":30,"time":1797492984287,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/register"},"reqId":"fe722934-3fe2-4921-ab73-eaa92a37798c","context":"HTTP","msg":"request","method":"POST","url":"/api/auth/register"}
+{"level":30,"time":1797492984291,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/register"},"reqId":"fe722934-3fe2-4921-ab73-eaa92a37798c","context":"HTTP","msg":"response","method":"POST","url":"/api/auth/register","statusCode":201,"durationMs":4}
+{"level":40,"time":1797492984291,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/register"},"reqId":"fe722934-3fe2-4921-ab73-eaa92a37798c","context":"ExceptionFilter","statusCode":400,"path":"/api/auth/register","msg":"request rejected"}
+{"level":30,"time":1797492984298,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797492984765,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/register"},"reqId":"89d965f0-1954-4470-a8c9-b3f974377631","context":"HTTP","msg":"request","method":"POST","url":"/api/auth/register"}
+{"level":30,"time":1797492984922,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/register"},"reqId":"89d965f0-1954-4470-a8c9-b3f974377631","context":"HTTP","msg":"response","method":"POST","url":"/api/auth/register","statusCode":201,"durationMs":157}
+{"level":30,"time":1797492985355,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/refresh"},"reqId":"8e90f8ad-48bd-4d8e-be23-5f8909460206","context":"HTTP","msg":"request","method":"POST","url":"/api/auth/refresh"}
+{"level":30,"time":1797492985719,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/refresh"},"reqId":"8e90f8ad-48bd-4d8e-be23-5f8909460206","context":"HTTP","msg":"response","method":"POST","url":"/api/auth/refresh","statusCode":200,"durationMs":364}
+{"level":30,"time":1797492986191,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/refresh"},"reqId":"768eabbd-e375-4918-8c65-2cc034f9cefa","context":"HTTP","msg":"request","method":"POST","url":"/api/auth/refresh"}
+{"level":30,"time":1797492986556,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/refresh"},"reqId":"768eabbd-e375-4918-8c65-2cc034f9cefa","context":"HTTP","msg":"response","method":"POST","url":"/api/auth/refresh","statusCode":200,"durationMs":365}
+{"level":40,"time":1797492986556,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/refresh"},"reqId":"768eabbd-e375-4918-8c65-2cc034f9cefa","context":"ExceptionFilter","statusCode":401,"path":"/api/auth/refresh","msg":"request rejected"}
+{"level":30,"time":1797492987023,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/orders/7"},"reqId":"9f9b745c-f7d4-48ba-99c8-cd776a9ed00e","context":"HTTP","msg":"request","method":"GET","url":"/api/orders/7","userId":"u-1"}
+{"level":30,"time":1797492987025,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/orders/7"},"reqId":"9f9b745c-f7d4-48ba-99c8-cd776a9ed00e","context":"HTTP","msg":"response","method":"GET","url":"/api/orders/7","statusCode":200,"durationMs":2,"userId":"u-1"}
+{"level":30,"time":1797492987605,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/orders/7"},"reqId":"2e7d70d7-cb7b-4eb6-b66e-b8b430de2e85","context":"HTTP","msg":"request","method":"GET","url":"/api/orders/7","userId":"u-4"}
+{"level":30,"time":1797492987607,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/orders/7"},"reqId":"2e7d70d7-cb7b-4eb6-b66e-b8b430de2e85","context":"HTTP","msg":"response","method":"GET","url":"/api/orders/7","statusCode":200,"durationMs":2,"userId":"u-4"}
+{"level":30,"time":1797492988113,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/orders/7"},"reqId":"cfd12ed3-915c-49d5-a3c2-53b6415495e7","context":"HTTP","msg":"request","method":"GET","url":"/api/orders/7","userId":"u-5"}
+{"level":30,"time":1797492988114,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/orders/7"},"reqId":"cfd12ed3-915c-49d5-a3c2-53b6415495e7","context":"HTTP","msg":"response","method":"GET","url":"/api/orders/7","statusCode":200,"durationMs":1,"userId":"u-5"}
+{"level":30,"time":1797492988570,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/orders"},"reqId":"7e87a253-5814-4369-807c-ff5d00080cea","context":"HTTP","msg":"request","method":"GET","url":"/api/orders","userId":"u-1"}
+{"level":30,"time":1797492988573,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/orders"},"reqId":"7e87a253-5814-4369-807c-ff5d00080cea","context":"HTTP","msg":"response","method":"GET","url":"/api/orders","statusCode":200,"durationMs":3,"userId":"u-1"}
+{"level":40,"time":1797492989080,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/orders/7"},"reqId":"49f316b9-cd4e-44d4-ba34-f4c706e93f80","context":"ExceptionFilter","statusCode":404,"path":"/api/orders/7","msg":"request rejected"}
+{"level":30,"time":1797492989564,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/orders"},"reqId":"b9a94355-0789-4e28-b512-04fc1a775730","context":"HTTP","msg":"request","method":"GET","url":"/api/orders","userId":"u-3"}
+{"level":30,"time":1797492989567,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/orders"},"reqId":"b9a94355-0789-4e28-b512-04fc1a775730","context":"HTTP","msg":"response","method":"GET","url":"/api/orders","statusCode":200,"durationMs":3,"userId":"u-3"}
+{"level":40,"time":1797492990104,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/orders/7"},"reqId":"b7ecadec-6405-4fa2-92e0-9ff7c675de58","context":"ExceptionFilter","statusCode":404,"path":"/api/orders/7","msg":"request rejected"}
+{"level":30,"time":1797492990598,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/orders"},"reqId":"2fe2cfc9-278d-4038-a6b0-46cc0d98cf53","context":"HTTP","msg":"request","method":"GET","url":"/api/orders","userId":"u-2"}
+{"level":30,"time":1797492990600,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/orders"},"reqId":"2fe2cfc9-278d-4038-a6b0-46cc0d98cf53","context":"HTTP","msg":"response","method":"GET","url":"/api/orders","statusCode":200,"durationMs":2,"userId":"u-2"}
+{"level":40,"time":1797492991164,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/orders/7"},"reqId":"7b6d105d-f40f-4953-b29c-c055a5f62aaa","context":"ExceptionFilter","statusCode":401,"path":"/api/orders/7","msg":"request rejected"}
+{"level":40,"time":1797492991610,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"PATCH","url":"/api/orders/7/status"},"reqId":"07e138e0-5855-4ab3-a3b4-0a8245f15990","context":"ExceptionFilter","statusCode":403,"path":"/api/orders/7/status","msg":"request rejected"}
+{"level":40,"time":1797492992135,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"PATCH","url":"/api/orders/7/status"},"reqId":"ecf69819-7800-4cf4-af5e-14f3b0ea77b2","context":"ExceptionFilter","statusCode":404,"path":"/api/orders/7/status","msg":"request rejected"}
+{"level":40,"time":1797492992642,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"PATCH","url":"/api/orders/7/status"},"reqId":"29a78ed0-b4de-432a-9644-34428cb86294","context":"ExceptionFilter","statusCode":403,"path":"/api/orders/7/status","msg":"request rejected"}
+{"level":40,"time":1797492993172,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/orders/7/cancel"},"reqId":"ed223f38-e07a-46e8-9883-5baeb1caa2ce","context":"ExceptionFilter","statusCode":403,"path":"/api/orders/7/cancel","msg":"request rejected"}
+{"level":40,"time":1797492993655,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/orders/7/cancel"},"reqId":"4e103deb-afdf-4b77-b53c-6cac3a68c5c2","context":"ExceptionFilter","statusCode":403,"path":"/api/orders/7/cancel","msg":"request rejected"}
+{"level":40,"time":1797492994146,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/orders/7/cancel"},"reqId":"fc13e626-0b35-40e1-ae0f-f28ad5fa7106","context":"ExceptionFilter","statusCode":404,"path":"/api/orders/7/cancel","msg":"request rejected"}
+{"level":30,"time":1797492994307,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":40,"time":1797492994719,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/orders"},"reqId":"6215c45d-f38e-4cf4-ab86-68be43aa9430","context":"ExceptionFilter","statusCode":403,"path":"/api/orders","msg":"request rejected"}
+{"level":40,"time":1797492995220,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/orders"},"reqId":"f460fead-f6a8-4693-874f-c1dee058b869","context":"ExceptionFilter","statusCode":403,"path":"/api/orders","msg":"request rejected"}
+{"level":40,"time":1797492995698,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/dishes"},"reqId":"56943770-9f50-4df8-951b-e40344c960cd","context":"ExceptionFilter","statusCode":403,"path":"/api/dishes","msg":"request rejected"}
+{"level":30,"time":1797492996197,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/dishes"},"reqId":"8c4babbc-bbd4-4fb3-9265-0d57f8dae702","context":"HTTP","msg":"request","method":"POST","url":"/api/dishes","userId":"u-4"}
+{"level":30,"time":1797492996201,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/dishes"},"reqId":"8c4babbc-bbd4-4fb3-9265-0d57f8dae702","context":"HTTP","msg":"response","method":"POST","url":"/api/dishes","statusCode":201,"durationMs":4,"userId":"u-4"}
+{"level":40,"time":1797492996201,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/dishes"},"reqId":"8c4babbc-bbd4-4fb3-9265-0d57f8dae702","context":"ExceptionFilter","statusCode":403,"path":"/api/dishes","msg":"request rejected"}
+{"level":30,"time":1797492996684,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/orders"},"reqId":"03346d6d-d195-4a97-bd3e-d165c5001da0","context":"HTTP","msg":"request","method":"POST","url":"/api/orders","userId":"u-1"}
+{"level":30,"time":1797492996688,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/orders"},"reqId":"03346d6d-d195-4a97-bd3e-d165c5001da0","context":"HTTP","msg":"response","method":"POST","url":"/api/orders","statusCode":201,"durationMs":4,"userId":"u-1"}
+{"level":40,"time":1797492996688,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/orders"},"reqId":"03346d6d-d195-4a97-bd3e-d165c5001da0","context":"ExceptionFilter","statusCode":400,"path":"/api/orders","msg":"request rejected"}
+{"level":30,"time":1797492997215,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/orders"},"reqId":"af01112a-1ecc-4263-bb22-32f4098c9738","context":"HTTP","msg":"request","method":"POST","url":"/api/orders","userId":"u-1"}
+{"level":30,"time":1797492997218,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/orders"},"reqId":"af01112a-1ecc-4263-bb22-32f4098c9738","context":"HTTP","msg":"response","method":"POST","url":"/api/orders","statusCode":201,"durationMs":3,"userId":"u-1"}
+{"level":40,"time":1797492997235,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/orders"},"reqId":"af01112a-1ecc-4263-bb22-32f4098c9738","context":"ExceptionFilter","statusCode":400,"path":"/api/orders","msg":"request rejected"}
+{"level":40,"time":1797492997719,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/orders"},"reqId":"933a3d51-8685-405b-aad2-d1fb3384dade","context":"ExceptionFilter","statusCode":401,"path":"/api/orders","msg":"request rejected"}
+{"level":30,"time":1797492998196,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"PATCH","url":"/api/orders/7/status"},"reqId":"eafaba9b-7915-4554-93f4-e50ca2e86ec7","context":"HTTP","msg":"request","method":"PATCH","url":"/api/orders/7/status","userId":"u-5"}
+{"level":30,"time":1797492998199,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"PATCH","url":"/api/orders/7/status"},"reqId":"eafaba9b-7915-4554-93f4-e50ca2e86ec7","context":"HTTP","msg":"response","method":"PATCH","url":"/api/orders/7/status","statusCode":200,"durationMs":3,"userId":"u-5"}
+{"level":40,"time":1797492998199,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"PATCH","url":"/api/orders/7/status"},"reqId":"eafaba9b-7915-4554-93f4-e50ca2e86ec7","context":"ExceptionFilter","statusCode":400,"path":"/api/orders/7/status","msg":"request rejected"}
+{"level":40,"time":1797492998712,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/login"},"reqId":"648792b4-3a90-4556-b5af-934b8c3c0f7a","context":"ExceptionFilter","statusCode":429,"path":"/api/auth/login","msg":"request rejected"}
+{"level":40,"time":1797492999202,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/login"},"reqId":"3c4c04a8-d875-49d1-b4af-36aae23ff8cf","context":"ExceptionFilter","statusCode":429,"path":"/api/auth/login","msg":"request rejected"}
+{"level":40,"time":1797492999756,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/login"},"reqId":"86afd631-e487-4538-9221-69028cc5a552","context":"ExceptionFilter","statusCode":429,"path":"/api/auth/login","msg":"request rejected"}
+{"level":40,"time":1797493000225,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/login"},"reqId":"7da3dfa0-0ece-4307-8c30-5b410fc67159","context":"ExceptionFilter","statusCode":429,"path":"/api/auth/login","msg":"request rejected"}
+{"level":40,"time":1797493000703,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/login"},"reqId":"12f6423c-0024-41b6-ad65-0d06f89f360f","context":"ExceptionFilter","statusCode":429,"path":"/api/auth/login","msg":"request rejected"}
+{"level":40,"time":1797493001161,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/login"},"reqId":"ec1c06b3-32d5-4575-b805-9373ab93951a","context":"ExceptionFilter","statusCode":429,"path":"/api/auth/login","msg":"request rejected"}
+{"level":30,"time":1797493001614,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/register"},"reqId":"ff8b5c09-f51c-4050-989e-9e3ae7a569d3","context":"HTTP","msg":"request","method":"POST","url":"/api/auth/register"}
+{"level":30,"time":1797493001621,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/register"},"reqId":"ff8b5c09-f51c-4050-989e-9e3ae7a569d3","context":"HTTP","msg":"response","method":"POST","url":"/api/auth/register","statusCode":201,"durationMs":7}
+{"level":40,"time":1797493001621,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/auth/register"},"reqId":"ff8b5c09-f51c-4050-989e-9e3ae7a569d3","context":"ExceptionFilter","statusCode":400,"path":"/api/auth/register","msg":"request rejected"}
+{"level":30,"time":1797493002067,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/orders"},"reqId":"fc5fb3d0-5483-459b-8c61-4d4c56e95c56","context":"HTTP","msg":"request","method":"POST","url":"/api/orders","userId":"u-1"}
+{"level":30,"time":1797493002071,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/orders"},"reqId":"fc5fb3d0-5483-459b-8c61-4d4c56e95c56","context":"HTTP","msg":"response","method":"POST","url":"/api/orders","statusCode":201,"durationMs":4,"userId":"u-1"}
+{"level":40,"time":1797493002072,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/orders"},"reqId":"fc5fb3d0-5483-459b-8c61-4d4c56e95c56","context":"ExceptionFilter","statusCode":400,"path":"/api/orders","msg":"request rejected"}
+{"level":30,"time":1797493002564,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/orders"},"reqId":"8716f968-0fba-41bd-83e0-c706ccf82660","context":"HTTP","msg":"request","method":"POST","url":"/api/orders","userId":"u-1"}
+{"level":30,"time":1797493002567,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/orders"},"reqId":"8716f968-0fba-41bd-83e0-c706ccf82660","context":"HTTP","msg":"response","method":"POST","url":"/api/orders","statusCode":201,"durationMs":3,"userId":"u-1"}
+{"level":40,"time":1797493002567,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/orders"},"reqId":"8716f968-0fba-41bd-83e0-c706ccf82660","context":"ExceptionFilter","statusCode":400,"path":"/api/orders","msg":"request rejected"}
+{"level":40,"time":1797493003104,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"ExceptionFilter","reqId":"","statusCode":413,"path":"/api/orders","msg":"request rejected"}
+{"level":40,"time":1797493003566,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"ExceptionFilter","reqId":"","statusCode":400,"path":"/api/orders","msg":"request rejected"}
+{"level":40,"time":1797493004030,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/auth/me"},"reqId":"78b1fd28-c7e5-4814-a473-956f3aa3fdf6","context":"ExceptionFilter","statusCode":401,"path":"/api/auth/me","msg":"request rejected"}
+{"level":30,"time":1797493004313,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":40,"time":1797493004558,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/probe/staff"},"reqId":"924b0967-0119-458e-8d95-37058261a3d7","context":"ExceptionFilter","statusCode":401,"path":"/api/probe/staff","msg":"request rejected"}
+{"level":30,"time":1797493005097,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/probe/health"},"reqId":"929ce610-77a5-4cd7-a2a6-fba72efc5c57","context":"HTTP","msg":"request","method":"GET","url":"/api/probe/health"}
+{"level":30,"time":1797493005099,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/probe/health"},"reqId":"929ce610-77a5-4cd7-a2a6-fba72efc5c57","context":"HTTP","msg":"response","method":"GET","url":"/api/probe/health","statusCode":200,"durationMs":2}
+{"level":30,"time":1797493005597,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/probe/health"},"reqId":"a53764e4-edfe-4e11-8f77-0472ca8c5152","context":"HTTP","msg":"request","method":"GET","url":"/api/probe/health"}
+{"level":30,"time":1797493005599,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/probe/health"},"reqId":"a53764e4-edfe-4e11-8f77-0472ca8c5152","context":"HTTP","msg":"response","method":"GET","url":"/api/probe/health","statusCode":200,"durationMs":2}
+{"level":30,"time":1797493006078,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/probe/health"},"reqId":"9579ca5d-7be7-4489-ace0-964fecbe7ad5","context":"HTTP","msg":"request","method":"GET","url":"/api/probe/health"}
+{"level":30,"time":1797493006080,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/probe/health"},"reqId":"9579ca5d-7be7-4489-ace0-964fecbe7ad5","context":"HTTP","msg":"response","method":"GET","url":"/api/probe/health","statusCode":200,"durationMs":2}
+{"level":40,"time":1797493006577,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/does-not-exist"},"reqId":"1438233f-3a60-4e61-9346-942a7c80b270","context":"ExceptionFilter","statusCode":404,"path":"/api/does-not-exist","msg":"request rejected"}
+{"level":30,"time":1797493007043,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"PATCH","url":"/api/orders/7/status"},"reqId":"6451ebd9-0b9f-430b-ade9-1708a224bd15","context":"HTTP","msg":"request","method":"PATCH","url":"/api/orders/7/status","userId":"u-4"}
+{"level":30,"time":1797493007045,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"PATCH","url":"/api/orders/7/status"},"reqId":"6451ebd9-0b9f-430b-ade9-1708a224bd15","context":"OrdersService","msg":"order status changed","orderId":7,"status":"PREPARING"}
+{"level":30,"time":1797493007054,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"PATCH","url":"/api/orders/7/status"},"reqId":"6451ebd9-0b9f-430b-ade9-1708a224bd15","context":"OrdersGateway","msg":"pushed order=7 status=PREPARING rooms=4"}
+{"level":30,"time":1797493007055,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"PATCH","url":"/api/orders/7/status"},"reqId":"6451ebd9-0b9f-430b-ade9-1708a224bd15","context":"HTTP","msg":"response","method":"PATCH","url":"/api/orders/7/status","statusCode":200,"durationMs":13,"userId":"u-4"}
+{"level":40,"time":1797493007546,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/orders/7/cancel"},"reqId":"13d06a0f-1b4a-4555-997f-e0b28baaf39d","context":"ExceptionFilter","statusCode":403,"path":"/api/orders/7/cancel","msg":"request rejected"}
+{"level":30,"time":1797493008055,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"PATCH","url":"/api/orders/7/status"},"reqId":"985bb72d-64ce-4927-8189-0723b63bc0ff","context":"HTTP","msg":"request","method":"PATCH","url":"/api/orders/7/status","userId":"u-5"}
+{"level":30,"time":1797493008057,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"PATCH","url":"/api/orders/7/status"},"reqId":"985bb72d-64ce-4927-8189-0723b63bc0ff","context":"OrdersService","msg":"order status changed","orderId":7,"status":"DELIVERED"}
+{"level":30,"time":1797493008058,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"PATCH","url":"/api/orders/7/status"},"reqId":"985bb72d-64ce-4927-8189-0723b63bc0ff","context":"OrdersGateway","msg":"pushed order=7 status=DELIVERED rooms=4"}
+{"level":30,"time":1797493008058,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"PATCH","url":"/api/orders/7/status"},"reqId":"985bb72d-64ce-4927-8189-0723b63bc0ff","context":"HTTP","msg":"response","method":"PATCH","url":"/api/orders/7/status","statusCode":200,"durationMs":3,"userId":"u-5"}
+{"level":30,"time":1797493008547,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/orders/7"},"reqId":"2ec15eb6-84da-4bd0-98f3-af5d6cbf7e34","context":"HTTP","msg":"request","method":"GET","url":"/api/orders/7","userId":"u-1"}
+{"level":30,"time":1797493008548,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/orders/7"},"reqId":"2ec15eb6-84da-4bd0-98f3-af5d6cbf7e34","context":"HTTP","msg":"response","method":"GET","url":"/api/orders/7","statusCode":200,"durationMs":2,"userId":"u-1"}
+{"level":40,"time":1797493009034,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/orders/7/cancel"},"reqId":"64728a9b-a17f-4cf7-95a8-df501f923ef1","context":"ExceptionFilter","statusCode":403,"path":"/api/orders/7/cancel","msg":"request rejected"}
+{"level":30,"time":1797493009524,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/dishes"},"reqId":"27b33200-7d5b-4fd0-8673-8300f1c2b9b5","context":"HTTP","msg":"request","method":"POST","url":"/api/dishes","userId":"u-4"}
+{"level":30,"time":1797493009529,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/dishes"},"reqId":"27b33200-7d5b-4fd0-8673-8300f1c2b9b5","context":"HTTP","msg":"response","method":"POST","url":"/api/dishes","statusCode":201,"durationMs":5,"userId":"u-4"}
+{"level":30,"time":1797493010019,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/support-messages"},"reqId":"62fbdd6f-c4e1-45ba-ad12-ba60bba2b955","context":"HTTP","msg":"request","method":"POST","url":"/api/support-messages"}
+{"level":30,"time":1797493010026,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"POST","url":"/api/support-messages"},"reqId":"62fbdd6f-c4e1-45ba-ad12-ba60bba2b955","context":"HTTP","msg":"response","method":"POST","url":"/api/support-messages","statusCode":201,"durationMs":8}
+{"level":30,"time":1797493010039,"pid":14332,"hostname":"DESKTOP-61CK8LP","reqId":"62fbdd6f-c4e1-45ba-ad12-ba60bba2b955","context":"TriageProcessor","msg":"triage job started","job":"triage","jobId":"triage-1","id":1}
+{"level":30,"time":1797493010048,"pid":14332,"hostname":"DESKTOP-61CK8LP","reqId":"62fbdd6f-c4e1-45ba-ad12-ba60bba2b955","context":"TriageService","msg":"triage status=classified reason=none category=billing latency=6ms input_tokens=190 output_tokens=10"}
+{"level":30,"time":1797493010049,"pid":14332,"hostname":"DESKTOP-61CK8LP","reqId":"62fbdd6f-c4e1-45ba-ad12-ba60bba2b955","context":"TriageProcessor","msg":"triage job completed","job":"triage","jobId":"triage-1","id":1,"ms":10}
+{"level":30,"time":1797493010061,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"TriageProcessor","reqId":"62fbdd6f-c4e1-45ba-ad12-ba60bba2b955","queue":"triage","job":"classify","jobId":"triage-1","outcome":"completed","attempts":1,"msg":"job completed"}
+{"level":30,"time":1797493010518,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/support-messages/1"},"reqId":"6aad947c-49c3-472a-9088-08d660e90ae5","context":"HTTP","msg":"request","method":"GET","url":"/api/support-messages/1","userId":"u-5"}
+{"level":30,"time":1797493010520,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/support-messages/1"},"reqId":"6aad947c-49c3-472a-9088-08d660e90ae5","context":"HTTP","msg":"response","method":"GET","url":"/api/support-messages/1","statusCode":200,"durationMs":2,"userId":"u-5"}
+{"level":40,"time":1797493011023,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/support-messages/1"},"reqId":"2999fa76-5ea5-41ed-a050-73509cfc9e5b","context":"ExceptionFilter","statusCode":403,"path":"/api/support-messages/1","msg":"request rejected"}
+{"level":30,"time":1797493011506,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/dev/mails"},"reqId":"51734c86-1351-4056-8ae5-05774352b1e1","context":"HTTP","msg":"request","method":"GET","url":"/api/dev/mails"}
+{"level":30,"time":1797493011509,"pid":14332,"hostname":"DESKTOP-61CK8LP","req":{"method":"GET","url":"/api/dev/mails"},"reqId":"51734c86-1351-4056-8ae5-05774352b1e1","context":"HTTP","msg":"response","method":"GET","url":"/api/dev/mails","statusCode":200,"durationMs":2}
+{"level":30,"time":1797493014329,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493024356,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493034369,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493044369,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493054379,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493064396,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493074413,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493084430,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493094447,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493104459,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493114468,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493124481,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493134493,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493144507,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493154527,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493164537,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493174538,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493184544,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493194561,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493204563,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493214574,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493224586,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493234599,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493244621,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493254637,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493264655,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493274676,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493284685,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493294690,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493304698,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493314712,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493324726,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493334737,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493344751,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493354758,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493364763,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493374777,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493384789,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493394798,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493404805,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493414818,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493424830,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493434843,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493444845,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493454858,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493464858,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493474863,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493484873,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493494876,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493504880,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493514931,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493524939,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493534949,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493544954,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493554981,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493564990,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493575003,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493585007,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493595020,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493605028,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493615031,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493625032,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493635039,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493645042,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493655055,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493665061,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493675071,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493685075,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493695094,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493705103,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493715105,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493725115,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493735123,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493745130,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493755133,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493765136,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493775150,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493785150,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493795152,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493805162,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493815176,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493825179,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493835192,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493845205,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493855218,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493865231,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493875247,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493885251,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493895259,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493905264,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493915272,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493925279,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493935300,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493945305,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493955319,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493965336,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493975342,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493985358,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797493995375,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494005381,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494015393,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494025396,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494035405,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494045419,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494055423,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494065425,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494075431,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494085444,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494095446,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494105460,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494115471,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494125481,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494135486,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494145500,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494155513,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494165513,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494175532,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494185536,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494195551,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494205562,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494215569,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494225572,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494235590,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494245596,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494255604,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494265606,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494275613,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494285626,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494295638,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494305646,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494315653,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494325668,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494335673,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494345674,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494355680,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494365684,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494375696,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494385698,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494395713,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494405726,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494415733,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494425744,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494435757,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494445769,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494455775,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494465786,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494475793,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494485798,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494495810,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494505822,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494515825,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494525828,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494535844,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494545847,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494555851,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494565855,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494575857,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494585871,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494595884,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494605885,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494615886,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494625887,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494635896,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494645912,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494655930,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494665930,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494675939,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494685941,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494695951,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494705955,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494715964,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494725972,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494735988,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494746002,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494756014,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494766020,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494776025,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494786035,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494796050,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494806064,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494816067,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494826072,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494836088,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494846090,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494856096,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494866107,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494876116,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494886120,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494896138,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494906146,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494916152,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494926158,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494936155,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494946167,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494956177,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494966219,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494976235,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494986243,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797494996250,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495006266,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495016278,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495026285,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495036290,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495046303,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495056332,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495066355,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495076366,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495086382,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495096389,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495106397,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495116410,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495126420,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495136428,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495146438,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495156458,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495166472,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495176482,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495186490,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495196503,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495206519,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495216524,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495226528,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495236544,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495246558,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495256560,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495266575,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495276576,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495286583,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495296586,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495306594,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495316597,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495326601,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495336610,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495346615,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495356617,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495366634,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495376652,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495386661,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495396680,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495406700,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495416718,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495426722,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495436742,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495446758,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495456760,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495466770,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495476789,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495486792,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495496795,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495506804,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495516805,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495526808,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495536815,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495546825,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495556830,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495566848,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495576865,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495586865,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495596879,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495606881,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495616902,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495626901,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495636915,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495646918,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495656919,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495666919,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495676942,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495686949,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495696965,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495706982,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495716982,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495726986,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495736998,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495747003,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495757003,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495767011,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495777030,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495787044,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}
+{"level":30,"time":1797495797047,"pid":14332,"hostname":"DESKTOP-61CK8LP","context":"EventLoopLag","msg":"event-loop lag p99=0.0ms max=0.0ms"}

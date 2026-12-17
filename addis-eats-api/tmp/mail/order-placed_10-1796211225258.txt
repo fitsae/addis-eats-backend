@@ -1,0 +1,10 @@
+Your order #10 at Bole Grill is confirmed.
+
+Items:
+- Tibs: 420.00 ETB
+
+Total: 420.00 ETB
+
+View your order: http://localhost:5500/orders/10
+
+Addis Eats

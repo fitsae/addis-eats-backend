@@ -1,0 +1,11 @@
+Your order #7 at Bole Grill is confirmed.
+
+Items:
+- Tibs: 420.00 ETB
+- Kitfo: 550.00 ETB
+
+Total: 970.00 ETB
+
+View your order: http://localhost:5500/orders/7
+
+Addis Eats
